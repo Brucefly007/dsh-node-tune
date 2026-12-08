@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "节点加速",
+    "description": "保持模型链路 TLS/TCP 热连接，自动刷新 GitHub 公开节点并识别最快节点；可在设置页导入、探测和管理自己的节点。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Node Turbo",
+    "description": "Keeps model links warm, auto-refreshes public GitHub proxy nodes, ranks the fastest, and lets you import and manage your own nodes from Settings.",
+    "detail": "docs/DETAIL.md"
+  }
+}

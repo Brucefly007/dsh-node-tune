@@ -1,0 +1,21 @@
+- insert:
+    - id: node-tune
+      name: '@local/dsh-node-tune'
+      config:
+        upstreams:
+          - origin: https://api.example.com
+            port: 3219
+            apiBase: /v1
+        warmConnections: 4
+        warmIntervalMs: 15000
+        requestTimeoutMs: 300000
+        interceptFetch: true
+        v2rayN:
+          path: ""
+        publicNodes:
+          enabled: true
+          auto: true
+          intervalMs: 1800000
+          probeMaxNodes: 40
+          probeSamples: 1
+          probeTimeoutMs: 2500

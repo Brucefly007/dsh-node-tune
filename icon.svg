@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Node Turbo">
+  <defs>
+    <linearGradient id="nt-bg" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="nt-bolt" x1="22" y1="10" x2="42" y2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fef08a"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="15" fill="url(#nt-bg)"/>
+  <path d="M31.2 9.5 17.8 35.2h11.1l-3.3 19.3 17.1-28.1H31.9l-.7-16.9Z" fill="url(#nt-bolt)" stroke="#fff7cc" stroke-width="1.4" stroke-linejoin="round"/>
+  <circle cx="16" cy="48" r="3.2" fill="#60a5fa"/>
+  <circle cx="48" cy="16" r="3.2" fill="#93c5fd"/>
+  <path d="M18.5 45.5 24 40M45.5 18.5 40 24" stroke="#93c5fd" stroke-width="2" stroke-linecap="round"/>
+</svg>
